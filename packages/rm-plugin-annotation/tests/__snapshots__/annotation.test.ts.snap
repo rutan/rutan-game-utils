@@ -1,0 +1,583 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`generateAnnotation > matches the snapshot for every supported type and tag in MZ 1`] = `
+"/*:
+ * @target MZ
+ * @plugindesc All Types
+ * @author rutan
+ * @url https://example.com/
+ * @base PluginCommonBase
+ * @orderAfter PluginCommonBase
+ * @orderBefore OtherPlugin
+ * @requiredAssets img/pictures/Logo
+ *
+ * @noteParam portrait
+ * @noteDir img/pictures/
+ * @noteType file
+ * @noteData actors
+ * @noteRequire 1
+ *
+ * @param group
+ * @text Group
+ * @type string
+ * @default
+ *
+ * @param message
+ * @parent group
+ * @type multiline_string
+ * @default Hello
+ *
+ * @param note
+ * @type note
+ * @default "a\\nb"
+ *
+ * @param rate
+ * @type number
+ * @min -1
+ * @max 10
+ * @decimals 2
+ * @default 1.5
+ *
+ * @param enabled
+ * @type boolean
+ * @on Enable
+ * @off Disable
+ * @default true
+ *
+ * @param mode
+ * @type select
+ * @option Fast
+ * @value fast
+ * @option Slow
+ * @value slow
+ * @default fast
+ *
+ * @param font
+ * @type combo
+ * @option Arial
+ * @option Serif
+ * @default Arial
+ *
+ * @param image
+ * @type file
+ * @dir img/pictures/
+ * @require 1
+ * @default Logo
+ *
+ * @param actor
+ * @type actor
+ * @default 1
+ *
+ * @param events
+ * @type common_event[]
+ * @default ["1","2"]
+ *
+ * @param map
+ * @type map
+ * @default 1
+ *
+ * @param switch
+ * @type switch
+ * @default 0
+ *
+ * @param variable
+ * @type variable
+ * @default 3
+ *
+ * @param stage
+ * @type struct<Stage>
+ * @default {"title":"First","reward":"{\\"item\\":\\"3\\",\\"counts\\":\\"[\\\\\\"4\\\\\\"]\\"}","bonuses":"[\\"{\\\\\\"item\\\\\\":\\\\\\"5\\\\\\",\\\\\\"counts\\\\\\":\\\\\\"[]\\\\\\"}\\"]","start":"{\\"mapId\\":\\"2\\",\\"x\\":\\"0\\",\\"y\\":\\"0\\"}"}
+ *
+ * @param rewards
+ * @type struct<Reward>[]
+ * @default ["{\\"item\\":\\"6\\",\\"counts\\":\\"[\\\\\\"7\\\\\\",\\\\\\"8\\\\\\"]\\"}"]
+ *
+ * @command show-message
+ * @text Show Message
+ *
+ * @arg lines
+ * @type string[]
+ * @default ["a","b"]
+ *
+ * @arg wait
+ * @type boolean
+ * @default false
+ *
+ * @arg at
+ * @type location
+ * @default {"mapId":"0","x":"0","y":"0"}
+ *
+ * @command reset
+ *
+ * @help
+ * Line 1
+ *
+ *   Line 3
+ */
+
+/*~struct~Stage:
+ * @param title
+ * @text Title
+ * @type string
+ * @default Stage
+ *
+ * @param reward
+ * @type struct<Reward>
+ * @default {"item":"2","counts":"[]"}
+ *
+ * @param bonuses
+ * @type struct<Reward>[]
+ * @default []
+ *
+ * @param start
+ * @type location
+ * @default {"mapId":"1","x":"2","y":"3"}
+ */
+
+/*~struct~Reward:
+ * @param item
+ * @text Item
+ * @type item
+ * @default 1
+ *
+ * @param counts
+ * @text Counts
+ * @type number[]
+ * @default ["1","2"]
+ */
+
+/*:ja
+ * @target MZ
+ * @plugindesc 全種類
+ * @author rutan
+ * @url https://example.com/
+ * @base PluginCommonBase
+ * @orderAfter PluginCommonBase
+ * @orderBefore OtherPlugin
+ * @requiredAssets img/pictures/Logo
+ *
+ * @noteParam portrait
+ * @noteDir img/pictures/
+ * @noteType file
+ * @noteData actors
+ * @noteRequire 1
+ *
+ * @param group
+ * @text Group
+ * @type string
+ * @default
+ *
+ * @param message
+ * @parent group
+ * @type multiline_string
+ * @default Hello
+ *
+ * @param note
+ * @type note
+ * @default "a\\nb"
+ *
+ * @param rate
+ * @type number
+ * @min -1
+ * @max 10
+ * @decimals 2
+ * @default 1.5
+ *
+ * @param enabled
+ * @type boolean
+ * @on 有効
+ * @off 無効
+ * @default true
+ *
+ * @param mode
+ * @type select
+ * @option 速い
+ * @value fast
+ * @option Slow
+ * @value slow
+ * @default fast
+ *
+ * @param font
+ * @type combo
+ * @option Arial
+ * @option Serif
+ * @default Arial
+ *
+ * @param image
+ * @type file
+ * @dir img/pictures/
+ * @require 1
+ * @default Logo
+ *
+ * @param actor
+ * @type actor
+ * @default 1
+ *
+ * @param events
+ * @type common_event[]
+ * @default ["1","2"]
+ *
+ * @param map
+ * @type map
+ * @default 1
+ *
+ * @param switch
+ * @type switch
+ * @default 0
+ *
+ * @param variable
+ * @type variable
+ * @default 3
+ *
+ * @param stage
+ * @type struct<Stage>
+ * @default {"title":"First","reward":"{\\"item\\":\\"3\\",\\"counts\\":\\"[\\\\\\"4\\\\\\"]\\"}","bonuses":"[\\"{\\\\\\"item\\\\\\":\\\\\\"5\\\\\\",\\\\\\"counts\\\\\\":\\\\\\"[]\\\\\\"}\\"]","start":"{\\"mapId\\":\\"2\\",\\"x\\":\\"0\\",\\"y\\":\\"0\\"}"}
+ *
+ * @param rewards
+ * @type struct<Reward>[]
+ * @default ["{\\"item\\":\\"6\\",\\"counts\\":\\"[\\\\\\"7\\\\\\",\\\\\\"8\\\\\\"]\\"}"]
+ *
+ * @command show-message
+ * @text メッセージ表示
+ *
+ * @arg lines
+ * @type string[]
+ * @default ["a","b"]
+ *
+ * @arg wait
+ * @type boolean
+ * @default false
+ *
+ * @arg at
+ * @type location
+ * @default {"mapId":"0","x":"0","y":"0"}
+ *
+ * @command reset
+ *
+ * @help
+ * 1行目
+ */
+
+/*~struct~Stage:ja
+ * @param title
+ * @text タイトル
+ * @type string
+ * @default Stage
+ *
+ * @param reward
+ * @type struct<Reward>
+ * @default {"item":"2","counts":"[]"}
+ *
+ * @param bonuses
+ * @type struct<Reward>[]
+ * @default []
+ *
+ * @param start
+ * @type location
+ * @default {"mapId":"1","x":"2","y":"3"}
+ */
+
+/*~struct~Reward:ja
+ * @param item
+ * @text アイテム
+ * @type item
+ * @default 1
+ *
+ * @param counts
+ * @text Counts
+ * @type number[]
+ * @default ["1","2"]
+ */
+"
+`;
+
+exports[`generateAnnotation > matches the snapshot for every supported type and tag in U2U 1`] = `
+"--[[:
+ * @target U2U
+ * @plugindesc All Types
+ * @author rutan
+ * @url https://example.com/
+ * @base PluginCommonBase
+ * @orderAfter PluginCommonBase
+ * @orderBefore OtherPlugin
+ * @requiredAssets img/pictures/Logo
+ *
+ * @noteParam portrait
+ * @noteDir img/pictures/
+ * @noteType file
+ * @noteData actors
+ * @noteRequire 1
+ *
+ * @param group
+ * @text Group
+ * @type string
+ * @default
+ *
+ * @param message
+ * @parent group
+ * @type multiline_string
+ * @default Hello
+ *
+ * @param note
+ * @type note
+ * @default "a\\nb"
+ *
+ * @param rate
+ * @type number
+ * @min -1
+ * @max 10
+ * @decimals 2
+ * @default 1.5
+ *
+ * @param enabled
+ * @type boolean
+ * @on Enable
+ * @off Disable
+ * @default true
+ *
+ * @param mode
+ * @type select
+ * @option Fast
+ * @value fast
+ * @option Slow
+ * @value slow
+ * @default fast
+ *
+ * @param font
+ * @type combo
+ * @option Arial
+ * @option Serif
+ * @default Arial
+ *
+ * @param image
+ * @type file
+ * @dir img/pictures/
+ * @require 1
+ * @default Logo
+ *
+ * @param actor
+ * @type actor
+ * @default 1
+ *
+ * @param events
+ * @type common_event[]
+ * @default ["1","2"]
+ *
+ * @param map
+ * @type map
+ * @default 1
+ *
+ * @param switch
+ * @type switch
+ * @default 0
+ *
+ * @param variable
+ * @type variable
+ * @default 3
+ *
+ * @param stage
+ * @type struct<Stage>
+ * @default {"title":"First","reward":"{\\"item\\":\\"3\\",\\"counts\\":\\"[\\\\\\"4\\\\\\"]\\"}","bonuses":"[\\"{\\\\\\"item\\\\\\":\\\\\\"5\\\\\\",\\\\\\"counts\\\\\\":\\\\\\"[]\\\\\\"}\\"]","start":"{\\"mapId\\":\\"2\\",\\"x\\":\\"0\\",\\"y\\":\\"0\\"}"}
+ *
+ * @param rewards
+ * @type struct<Reward>[]
+ * @default ["{\\"item\\":\\"6\\",\\"counts\\":\\"[\\\\\\"7\\\\\\",\\\\\\"8\\\\\\"]\\"}"]
+ *
+ * @command show-message
+ * @text Show Message
+ *
+ * @arg lines
+ * @type string[]
+ * @default ["a","b"]
+ *
+ * @arg wait
+ * @type boolean
+ * @default false
+ *
+ * @arg at
+ * @type location
+ * @default {"mapId":"0","x":"0","y":"0"}
+ *
+ * @command reset
+ *
+ * @help
+ * Line 1
+ *
+ *   Line 3
+]]
+
+--[[~struct~Stage:
+ * @param title
+ * @text Title
+ * @type string
+ * @default Stage
+ *
+ * @param reward
+ * @type struct<Reward>
+ * @default {"item":"2","counts":"[]"}
+ *
+ * @param bonuses
+ * @type struct<Reward>[]
+ * @default []
+ *
+ * @param start
+ * @type location
+ * @default {"mapId":"1","x":"2","y":"3"}
+]]
+
+--[[~struct~Reward:
+ * @param item
+ * @text Item
+ * @type item
+ * @default 1
+ *
+ * @param counts
+ * @text Counts
+ * @type number[]
+ * @default ["1","2"]
+]]
+
+--[[:ja
+ * @target U2U
+ * @plugindesc 全種類
+ * @author rutan
+ * @url https://example.com/
+ * @base PluginCommonBase
+ * @orderAfter PluginCommonBase
+ * @orderBefore OtherPlugin
+ * @requiredAssets img/pictures/Logo
+ *
+ * @noteParam portrait
+ * @noteDir img/pictures/
+ * @noteType file
+ * @noteData actors
+ * @noteRequire 1
+ *
+ * @param group
+ * @text Group
+ * @type string
+ * @default
+ *
+ * @param message
+ * @parent group
+ * @type multiline_string
+ * @default Hello
+ *
+ * @param note
+ * @type note
+ * @default "a\\nb"
+ *
+ * @param rate
+ * @type number
+ * @min -1
+ * @max 10
+ * @decimals 2
+ * @default 1.5
+ *
+ * @param enabled
+ * @type boolean
+ * @on 有効
+ * @off 無効
+ * @default true
+ *
+ * @param mode
+ * @type select
+ * @option 速い
+ * @value fast
+ * @option Slow
+ * @value slow
+ * @default fast
+ *
+ * @param font
+ * @type combo
+ * @option Arial
+ * @option Serif
+ * @default Arial
+ *
+ * @param image
+ * @type file
+ * @dir img/pictures/
+ * @require 1
+ * @default Logo
+ *
+ * @param actor
+ * @type actor
+ * @default 1
+ *
+ * @param events
+ * @type common_event[]
+ * @default ["1","2"]
+ *
+ * @param map
+ * @type map
+ * @default 1
+ *
+ * @param switch
+ * @type switch
+ * @default 0
+ *
+ * @param variable
+ * @type variable
+ * @default 3
+ *
+ * @param stage
+ * @type struct<Stage>
+ * @default {"title":"First","reward":"{\\"item\\":\\"3\\",\\"counts\\":\\"[\\\\\\"4\\\\\\"]\\"}","bonuses":"[\\"{\\\\\\"item\\\\\\":\\\\\\"5\\\\\\",\\\\\\"counts\\\\\\":\\\\\\"[]\\\\\\"}\\"]","start":"{\\"mapId\\":\\"2\\",\\"x\\":\\"0\\",\\"y\\":\\"0\\"}"}
+ *
+ * @param rewards
+ * @type struct<Reward>[]
+ * @default ["{\\"item\\":\\"6\\",\\"counts\\":\\"[\\\\\\"7\\\\\\",\\\\\\"8\\\\\\"]\\"}"]
+ *
+ * @command show-message
+ * @text メッセージ表示
+ *
+ * @arg lines
+ * @type string[]
+ * @default ["a","b"]
+ *
+ * @arg wait
+ * @type boolean
+ * @default false
+ *
+ * @arg at
+ * @type location
+ * @default {"mapId":"0","x":"0","y":"0"}
+ *
+ * @command reset
+ *
+ * @help
+ * 1行目
+]]
+
+--[[~struct~Stage:ja
+ * @param title
+ * @text タイトル
+ * @type string
+ * @default Stage
+ *
+ * @param reward
+ * @type struct<Reward>
+ * @default {"item":"2","counts":"[]"}
+ *
+ * @param bonuses
+ * @type struct<Reward>[]
+ * @default []
+ *
+ * @param start
+ * @type location
+ * @default {"mapId":"1","x":"2","y":"3"}
+]]
+
+--[[~struct~Reward:ja
+ * @param item
+ * @text アイテム
+ * @type item
+ * @default 1
+ *
+ * @param counts
+ * @text Counts
+ * @type number[]
+ * @default ["1","2"]
+]]
+"
+`;

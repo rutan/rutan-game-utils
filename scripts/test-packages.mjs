@@ -9,7 +9,7 @@ import { promisify } from 'node:util';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const require = createRequire(import.meta.url);
 const execFileAsync = promisify(execFile);
-const packages = ['frame-tween', 'mini-random', 'deployment-zip'];
+const packages = ['frame-tween', 'mini-random', 'deployment-zip', 'rm-plugin-annotation'];
 const typeScriptVersion = require('typescript/package.json').version;
 const nodeTypesVersion = require('@types/node/package.json').version;
 const installOptions = ['--ignore-scripts', '--no-audit', '--no-fund', '--package-lock=false'];
