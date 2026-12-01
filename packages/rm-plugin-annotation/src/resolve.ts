@@ -157,6 +157,8 @@ export function resolvePlugin(plugin: PluginDefinition): ResolvedPlugin {
         fail(`Invalid name in ${path}: ${JSON.stringify(field.name)}`);
       }
       if (field.name === '__proto__') fail(`${path} cannot use the name __proto__.`);
+      // The JavaScript parser writes field names into JSDoc comments, which "*/" would close early.
+      if (field.name.includes('*/')) fail(`Name in ${path} cannot contain "*/": ${JSON.stringify(field.name)}`);
       if (names.has(field.name)) fail(`Duplicate name in ${path}: ${field.name}`);
       names.add(field.name);
     }

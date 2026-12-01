@@ -68,6 +68,17 @@ describe('resolvePlugin', () => {
     expectError({ commands: [defineCommand({ name: 'run' }), defineCommand({ name: 'run' })] }, 'Duplicate command');
   });
 
+  it('rejects names that would close a JSDoc comment', () => {
+    expectError(
+      { parameters: [defineStringParameter({ name: 'a*/b', default: '' })] },
+      'Name in parameters cannot contain "*/": "a*/b"',
+    );
+    expectError(
+      { commands: [defineCommand({ name: 'run', arguments: [defineNumberArgument({ name: 'a*/b', default: 0 })] })] },
+      'Name in commands.run cannot contain "*/"',
+    );
+  });
+
   it('rejects circular parent references', () => {
     expectError(
       {
