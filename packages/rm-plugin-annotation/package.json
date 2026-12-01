@@ -1,0 +1,65 @@
+{
+  "name": "@rutan/rm-plugin-annotation",
+  "version": "0.0.0",
+  "description": "Generate RPG Maker plugin annotations, types, and parameter parsers.",
+  "keywords": [
+    "annotation",
+    "plugin",
+    "rpg-maker",
+    "rpg-maker-mv",
+    "rpg-maker-mz"
+  ],
+  "homepage": "https://github.com/rutan/rutan-game-utils/tree/main/packages/rm-plugin-annotation#readme",
+  "bugs": {
+    "url": "https://github.com/rutan/rutan-game-utils/issues"
+  },
+  "license": "MIT-0",
+  "author": "ru_shalm <ru_shalm@hazimu.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rutan/rutan-game-utils.git",
+    "directory": "packages/rm-plugin-annotation"
+  },
+  "bin": {
+    "rm-plugin-annotation": "bin/rm-plugin-annotation"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "src"
+  ],
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "run-s lint:*",
+    "lint:oxfmt": "oxfmt -c ../../.oxfmtrc.json --check .",
+    "lint:oxlint": "oxlint .",
+    "lint:tsc": "tsc",
+    "format": "run-s format:*",
+    "format:oxfmt": "oxfmt -c ../../.oxfmtrc.json .",
+    "format:oxlint": "oxlint --fix ."
+  },
+  "dependencies": {
+    "citty": "^0.2.2",
+    "consola": "^3.4.2",
+    "jiti": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
