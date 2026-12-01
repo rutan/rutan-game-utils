@@ -1,6 +1,6 @@
 {
   "name": "@rutan/rm-plugin-annotation",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Generate RPG Maker plugin annotations, types, and parameter parsers.",
   "keywords": [
     "annotation",
